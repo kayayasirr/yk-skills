@@ -1,4 +1,4 @@
-# Kullandığım yapay zekâ skill'leri
+# YK Skills: oyun, video ve gönderi yaparken kullandıklarım
 
 [English](README.md) · **Türkçe**
 

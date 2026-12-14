@@ -1,4 +1,4 @@
-# The agent skills I use
+# YK Skills: what I use to make games, videos and posts
 
 **English** · [Türkçe](README.tr.md)
 
